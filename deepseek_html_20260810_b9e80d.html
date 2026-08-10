@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>صدقة جارية عن روح المرحوم جمال عباس</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Cairo:wght@300;400;500;600;700;800&family=El+Messiri:wght@400;500;600;700&display=swap');
+
+        :root {
+            --gold-primary: #d4af37;
+            --gold-light: #f0d878;
+            --gold-dark: #b8902a;
+            --bg-dark: #0a100a;
+            --bg-card: rgba(20, 28, 18, 0.85);
+            --text-primary: #f0e6d2;
+            --text-secondary: #c0b090;
+            --border-gold: rgba(200, 160, 60, 0.4);
+            --shadow-lg: 0 25px 50px rgba(0, 0, 0, 0.6);
+            --radius-xl: clamp(20px, 4vw, 36px);
+            --radius-lg: clamp(16px, 3vw, 28px);
+            --radius-md: clamp(12px, 2.5vw, 24px);
+            --spacing-section: clamp(16px, 2.5vw, 28px);
+            --font-size-title: clamp(1.5rem, 4vw, 2.6rem);
+            --font-size-subtitle: clamp(1rem, 2.5vw, 1.4rem);
+            --font-size-body: clamp(0.9rem, 1.8vw, 1.15rem);
+            --font-size-quran: clamp(1.1rem, 2.5vw, 1.6rem);
+            --font-size-dua: clamp(1rem, 2vw, 1.3rem);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            font-size: 16px;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Cairo', 'El Messiri', sans-serif;
+            background: var(--bg-dark);
+            background-image: 
+                radial-gradient(ellipse at 25% 15%, rgba(180, 140, 60, 0.06) 0%, transparent 55%),
+                radial-gradient(ellipse at 75% 85%, rgba(140, 180, 100, 0.04) 0%, transparent 55%),
+                radial-gradient(ellipse at 50% 50%, rgba(25, 40, 18, 0.95) 0%, #080e08 100%);
+            background-attachment: fixed;
+            color: var(--text-primary);
+            min-height: 100vh;
+            min-height: 100dvh;
+            padding: clamp(12px, 2vw, 28px);
+            position: relative;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg width='200' height='200' viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23b8943a' stroke-width='0.3' opacity='0.05'%3E%3Cpath d='M100 10 L130 40 L160 30 L150 70 L190 90 L150 110 L160 150 L120 130 L100 170 L80 130 L40 150 L50 110 L10 90 L50 70 L40 30 L70 40 Z'/%3E%3Ccircle cx='100' cy='100' r='35'/%3E%3Ccircle cx='100' cy='100' r='50'/%3E%3C/g%3E%3C/svg%3E");
+            background-size: clamp(140px, 20vw, 220px);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 880px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-section);
+        }
+
+        .main-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1.5px solid var(--border-gold);
+            border-radius: var(--radius-xl);
+            padding: clamp(20px, 4vw, 38px) clamp(16px, 3vw, 30px);
+            box-shadow: var(--shadow-lg), inset 0 1px 0 rgba(255,255,255,0.05);
+            text-align: center;
+            width: 100%;
+        }
+
+        .bismillah {
+            font-family: 'Amiri Quran', serif;
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            color: #e2c87a;
+            margin-bottom: clamp(8px, 1.5vw, 15px);
+            text-shadow: 0 0 20px rgba(210, 170, 50, 0.4);
+            line-height: 1.6;
+        }
+
+        .title {
+            font-size: var(--font-size-title);
+            font-weight: 800;
+            color: var(--gold-light);
+            margin-bottom: clamp(4px, 1vw, 10px);
+            text-shadow: 0 2px 12px rgba(0,0,0,0.6);
+            letter-spacing: 1px;
+            background: linear-gradient(180deg, #f7e3a8 0%, #d4af37 50%, #b8902a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .subtitle {
+            font-size: var(--font-size-subtitle);
+            color: #bca66a;
+            margin-bottom: clamp(12px, 2vw, 22px);
+            font-weight: 500;
+        }
+
+        .name-frame {
+            display: inline-block;
+            background: rgba(18, 24, 14, 0.7);
+            border: 1.5px solid rgba(200, 155, 55, 0.5);
+            border-radius: 50px;
+            padding: clamp(8px, 1.5vw, 14px) clamp(20px, 4vw, 40px);
+            margin: clamp(6px, 1.5vw, 12px) 0;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.4), 0 0 25px rgba(180, 130, 30, 0.1);
+        }
+
+        .name-highlight {
+            font-size: clamp(1.5rem, 3.5vw, 2.4rem);
+            font-weight: 800;
+            color: #f7d878;
+            text-shadow: 0 0 18px rgba(240, 200, 70, 0.6);
+            letter-spacing: 1px;
+        }
+
+        .divider {
+            width: clamp(80px, 15vw, 130px);
+            height: 2.5px;
+            background: linear-gradient(90deg, transparent, var(--gold-primary), transparent);
+            margin: clamp(16px, 2.5vw, 28px) auto;
+            border-radius: 5px;
+        }
+
+        .dedication-box {
+            background: rgba(18, 22, 14, 0.55);
+            border: 1px solid rgba(195, 150, 55, 0.3);
+            border-radius: var(--radius-lg);
+            padding: clamp(16px, 3vw, 28px) clamp(14px, 2.5vw, 22px);
+            margin: clamp(12px, 2vw, 20px) 0;
+            font-size: var(--font-size-body);
+            line-height: 2;
+            color: #e5d5b0;
+            backdrop-filter: blur(8px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+
+        .section-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1.5px solid rgba(185, 145, 55, 0.3);
+            border-radius: var(--radius-lg);
+            padding: clamp(18px, 3vw, 30px) clamp(14px, 2.5vw, 24px);
+            box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+            width: 100%;
+        }
+
+        .section-title {
+            font-size: clamp(1.3rem, 3vw, 2rem);
+            font-weight: 700;
+            color: #e4c468;
+            margin-bottom: clamp(14px, 2.5vw, 22px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: clamp(6px, 1.5vw, 12px);
+            text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+            flex-wrap: wrap;
+            text-align: center;
+        }
+
+        .section-title i {
+            color: var(--gold-primary);
+            font-size: clamp(1rem, 2vw, 1.5rem);
+        }
+
+        .dua-text {
+            font-size: var(--font-size-dua);
+            line-height: 2.2;
+            color: #f0e2c0;
+            background: rgba(10, 14, 8, 0.4);
+            border-radius: var(--radius-md);
+            padding: clamp(14px, 2.5vw, 24px) clamp(12px, 2vw, 20px);
+            border-right: 4px solid #c9a84c;
+            text-align: justify;
+            box-shadow: inset 0 2px 12px rgba(0,0,0,0.3);
+        }
+
+        .tasbih-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(130px, 45%), 1fr));
+            gap: clamp(8px, 1.8vw, 16px);
+            margin-top: clamp(10px, 2vw, 18px);
+        }
+
+        .tasbih-card {
+            background: linear-gradient(145deg, #1e2a16, #141f0f);
+            border: 1.5px solid rgba(200, 155, 50, 0.4);
+            border-radius: var(--radius-md);
+            padding: clamp(14px, 2.5vw, 22px) clamp(8px, 1.5vw, 14px);
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .tasbih-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 14px 28px rgba(200, 155, 45, 0.2);
+            border-color: var(--gold-primary);
+            background: linear-gradient(145deg, #25381b, #192611);
+        }
+
+        .tasbih-card:active {
+            transform: scale(0.95);
+            background: #2a3d1f;
+            transition: all 0.1s;
+        }
+
+        .tasbih-text {
+            font-size: clamp(1rem, 2vw, 1.35rem);
+            font-weight: 700;
+            color: #f3dfa8;
+            margin-bottom: 4px;
+        }
+
+        .tasbih-count {
+            font-size: clamp(0.8rem, 1.5vw, 1rem);
+            color: #bca85c;
+            background: rgba(0,0,0,0.5);
+            border-radius: 20px;
+            padding: 3px 12px;
+            display: inline-block;
+            margin-top: 4px;
+            border: 1px solid rgba(180, 140, 50, 0.25);
+        }
+
+        .quran-section {
+            background: rgba(8, 12, 6, 0.6);
+            backdrop-filter: blur(8px);
+            border-radius: var(--radius-md);
+            padding: clamp(14px, 2.5vw, 22px) clamp(12px, 2vw, 18px);
+            margin: clamp(12px, 2vw, 20px) 0;
+            border: 1px solid rgba(190, 150, 55, 0.25);
+        }
+
+        .surah-title {
+            font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+            color: #dab858;
+            font-weight: 700;
+            margin: clamp(8px, 1.5vw, 15px) 0;
+            text-align: center;
+            font-family: 'Amiri Quran', serif;
+            text-shadow: 0 0 12px rgba(200, 150, 30, 0.3);
+        }
+
+        .quran-verses {
+            font-family: 'Amiri Quran', serif;
+            font-size: var(--font-size-quran);
+            line-height: 2.4;
+            color: #f4ecd5;
+            text-align: center;
+            direction: rtl;
+            background: rgba(0,0,0,0.25);
+            border-radius: var(--radius-md);
+            padding: clamp(14px, 2.5vw, 22px) clamp(10px, 2vw, 16px);
+            letter-spacing: 0.3px;
+        }
+
+        .quran-verses .ayah {
+            display: block;
+            margin: clamp(4px, 1vw, 8px) 0;
+        }
+
+        .share-section {
+            text-align: center;
+        }
+
+        .share-description {
+            font-size: var(--font-size-body);
+            color: #ccb87a;
+            margin-bottom: clamp(12px, 2vw, 20px);
+            line-height: 1.8;
+        }
+
+        .share-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: clamp(8px, 1.5vw, 14px);
+            margin-top: clamp(12px, 2vw, 20px);
+        }
+
+        .share-btn {
+            background: linear-gradient(135deg, rgba(28, 36, 20, 0.9), rgba(20, 28, 14, 0.9));
+            border: 1.5px solid rgba(195, 150, 55, 0.5);
+            color: #e8d5a0;
+            padding: clamp(10px, 1.8vw, 14px) clamp(16px, 2.5vw, 24px);
+            border-radius: 40px;
+            font-size: clamp(0.85rem, 1.6vw, 1.1rem);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            backdrop-filter: blur(10px);
+            text-decoration: none;
+            white-space: nowrap;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            -webkit-tap-highlight-color: transparent;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        .share-btn i {
+            font-size: clamp(0.9rem, 1.5vw, 1.2rem);
+        }
+
+        .share-btn:hover {
+            background: var(--gold-primary);
+            color: #111a0c;
+            border-color: var(--gold-primary);
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px rgba(200, 155, 45, 0.35);
+        }
+
+        .share-btn:active {
+            transform: scale(0.95);
+        }
+
+        .footer-note {
+            margin-top: clamp(20px, 3vw, 35px);
+            color: #9a8a60;
+            font-size: clamp(0.8rem, 1.4vw, 1rem);
+            font-weight: 500;
+        }
+
+        @media (max-width: 380px) {
+            .tasbih-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 6px;
+            }
+            .share-buttons {
+                gap: 6px;
+            }
+            .share-btn {
+                padding: 10px 14px;
+                font-size: 0.8rem;
+                gap: 5px;
+            }
+            .name-frame {
+                padding: 8px 18px;
+            }
+        }
+
+        @media (min-width: 768px) and (max-width: 1024px) {
+            .tasbih-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            .container {
+                max-width: 90%;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .container {
+                max-width: 880px;
+            }
+            .tasbih-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (prefers-color-scheme: light) {
+            body {
+                background: #f5f0e0;
+                background-image: 
+                    radial-gradient(ellipse at 25% 15%, rgba(180, 140, 60, 0.1) 0%, transparent 55%),
+                    radial-gradient(ellipse at 75% 85%, rgba(140, 180, 100, 0.08) 0%, transparent 55%);
+                color: #3a3020;
+            }
+            .main-card, .section-card {
+                background: rgba(255, 250, 240, 0.85);
+                border-color: rgba(180, 140, 60, 0.4);
+                color: #3a3020;
+            }
+            .dedication-box, .dua-text, .quran-verses {
+                background: rgba(0,0,0,0.03);
+                color: #3a3020;
+            }
+            .tasbih-card {
+                background: linear-gradient(145deg, #f0ead5, #e8e0c8);
+                border-color: rgba(180, 140, 60, 0.5);
+                color: #3a3020;
+            }
+            .tasbih-text {
+                color: #5a4a20;
+            }
+            .share-btn {
+                background: rgba(240, 235, 220, 0.9);
+                color: #5a4a20;
+                border-color: rgba(180, 140, 60, 0.6);
+            }
+            .share-btn:hover {
+                background: var(--gold-primary);
+                color: #fff;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- البطاقة الرئيسية -->
+        <div class="main-card">
+            <div class="bismillah">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+            <h1 class="title">صَدَقَةٌ جَارِيَةٌ</h1>
+            <h2 class="subtitle">عَنْ رُوحِ ٱلْمَرْحُومِ</h2>
+            <div class="name-frame">
+                <span class="name-highlight">جَمَال عَبَّاس</span>
+            </div>
+            <div class="divider"></div>
+            <div class="dedication-box">
+                <p style="font-weight: 600; margin-bottom: 8px;">
+                    صَدَقَةٌ جَارِيَةٌ أُنْشِئَتْ بِنِيَّةِ ٱلْوُصُولِ لِلْأَجْرِ وَٱلثَّوَابِ إِلَىٰ رُوحِ <strong>جَمَال عَبَّاس</strong>.
+                </p>
+                <p>
+                    كُلُّ دُعَاءٍ أَوْ قِرَاءَةٍ أَوْ تَسْبِيحٍ أَوْ مُشَارَكَةٍ مِنْ هَٰذِهِ ٱلصَّفْحَةِ هِيَ مُسَاهَمَةٌ فِي عَمَلٍ صَالِحٍ لَا يَنْقَطِعُ أَجْرُهُ بِإِذْنِ ٱللَّٰهِ.
+                </p>
+            </div>
+        </div>
+
+        <!-- قسم الدعاء -->
+        <div class="section-card">
+            <div class="section-title">
+                <i class="fas fa-praying-hands"></i> دُعَاءٌ لِـ جَمَال عَبَّاس <i class="fas fa-praying-hands"></i>
+            </div>
+            <div class="dua-text">
+                ٱللَّٰهُمَّ ٱغْفِرْ لَهُ وَٱرْحَمْهُ، وَعَافِهِ وَٱعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَٱغْسِلْهُ بِٱلْمَاءِ وَٱلثَّلْجِ وَٱلْبَرَدِ، وَنَقِّهِ مِنَ ٱلْخَطَايَا كَمَا يُنَقَّى ٱلثَّوْبُ ٱلْأَبْيَضُ مِنَ ٱلدَّنَسِ. وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ، وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ، وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ، وَأَدْخِلْهُ ٱلْجَنَّةَ، وَأَعِذْهُ مِنْ عَذَابِ ٱلْقَبْرِ وَمِنْ عَذَابِ ٱلنَّارِ.
+            </div>
+        </div>
+
+        <!-- قسم التسبيح -->
+        <div class="section-card">
+            <div class="section-title">
+                <i class="fas fa-seedling"></i> سَبِّحْ وَأَهْدِ ٱلثَّوَابَ لِرُوحِ جَمَال عَبَّاس <i class="fas fa-seedling"></i>
+            </div>
+            <div class="tasbih-grid" id="tasbihContainer">
+                <!-- يتم إنشاء الكروت عبر JavaScript -->
+            </div>
+            <p style="text-align: center; margin-top: clamp(10px, 2vw, 18px); color: #bca44a; font-weight: 500;">
+                ٱضْغَطْ عَلَىٰ ٱلذِّكْرِ لِتَسْجِيلِ تَسْبِيحَةٍ وَإِهْدَاءِ ثَوَابِهَا
+            </p>
+        </div>
+
+        <!-- قسم القرآن -->
+        <div class="section-card">
+            <div class="section-title">
+                <i class="fas fa-quran"></i> ٱقْرَأْ وَأَهْدِ ٱلثَّوَابَ لِرُوحِ جَمَال عَبَّاس <i class="fas fa-quran"></i>
+            </div>
+            
+            <div class="quran-section">
+                <div class="surah-title">سُورَةُ ٱلْفَاتِحَةِ</div>
+                <div class="quran-verses">
+                    <span class="ayah">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</span>
+                    <span class="ayah">ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ</span>
+                    <span class="ayah">ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</span>
+                    <span class="ayah">مَٰلِكِ يَوْمِ ٱلدِّينِ</span>
+                    <span class="ayah">إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ</span>
+                    <span class="ayah">ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ</span>
+                    <span class="ayah">صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ</span>
+                </div>
+            </div>
+
+            <div class="quran-section">
+                <div class="surah-title">سُورَةُ ٱلْإِخْلَاصِ</div>
+                <div class="quran-verses">
+                    <span class="ayah">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</span>
+                    <span class="ayah">قُلْ هُوَ ٱللَّهُ أَحَدٌ</span>
+                    <span class="ayah">ٱللَّهُ ٱلصَّمَدُ</span>
+                    <span class="ayah">لَمْ يَلِدْ وَلَمْ يُولَدْ</span>
+                    <span class="ayah">وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ</span>
+                </div>
+            </div>
+
+            <div class="quran-section">
+                <div class="surah-title">سُورَةُ ٱلْفَلَقِ</div>
+                <div class="quran-verses">
+                    <span class="ayah">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</span>
+                    <span class="ayah">قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ</span>
+                    <span class="ayah">مِن شَرِّ مَا خَلَقَ</span>
+                    <span class="ayah">وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ</span>
+                    <span class="ayah">وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ</span>
+                    <span class="ayah">وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ</span>
+                </div>
+            </div>
+
+            <div class="quran-section">
+                <div class="surah-title">سُورَةُ ٱلنَّاسِ</div>
+                <div class="quran-verses">
+                    <span class="ayah">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</span>
+                    <span class="ayah">قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ</span>
+                    <span class="ayah">مَلِكِ ٱلنَّاسِ</span>
+                    <span class="ayah">إِلَٰهِ ٱلنَّاسِ</span>
+                    <span class="ayah">مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ</span>
+                    <span class="ayah">ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ</span>
+                    <span class="ayah">مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- قسم المشاركة -->
+        <div class="section-card share-section">
+            <div class="section-title">
+                <i class="fas fa-share-alt"></i> شَارِكِ ٱلصَّدَقَةَ ٱلْجَارِيَةَ <i class="fas fa-share-alt"></i>
+            </div>
+            <p class="share-description">
+                ٱنْشُرْ هَٰذِهِ ٱلصَّدَقَةَ لِتَصِلَ إِلَىٰ رُوحِ جَمَال عَبَّاس، فَٱلدَّالُّ عَلَىٰ ٱلْخَيْرِ كَفَاعِلِهِ.
+            </p>
+            <div class="share-buttons">
+                <button class="share-btn" id="shareWhatsApp">
+                    <i class="fab fa-whatsapp"></i> وَاتْسَاب
+                </button>
+                <button class="share-btn" id="shareFacebook">
+                    <i class="fab fa-facebook-f"></i> فِيسْبُوك
+                </button>
+                <button class="share-btn" id="shareTwitter">
+                    <i class="fab fa-twitter"></i> تْوِيتَر
+                </button>
+                <button class="share-btn" id="shareTelegram">
+                    <i class="fab fa-telegram-plane"></i> تِيلِيجْرَام
+                </button>
+                <button class="share-btn" id="shareMessenger">
+                    <i class="fab fa-facebook-messenger"></i> مَاسِنْجَر
+                </button>
+                <button class="share-btn" id="shareEmail">
+                    <i class="fas fa-envelope"></i> بَرِيد
+                </button>
+                <button class="share-btn" id="shareNative">
+                    <i class="fas fa-share-alt"></i> مُشَارَكَة
+                </button>
+                <button class="share-btn" id="copyLink">
+                    <i class="fas fa-copy"></i> نَسْخ
+                </button>
+            </div>
+            <p class="footer-note">
+                جَعَلَهُ ٱللَّٰهُ فِي مَوَازِينِ حَسَنَاتِ جَمَال عَبَّاس وَجَمِيعِ مَوْتَىٰ ٱلْمُسْلِمِينَ.
+            </p>
+        </div>
+    </div>
+
+    <script>
+        (function() {
+            const tasbihPhrases = [
+                "سُبْحَانَ ٱللَّٰهِ",
+                "ٱلْحَمْدُ لِلَّٰهِ",
+                "ٱللَّٰهُ أَكْبَرُ",
+                "لَا إِلَٰهَ إِلَّا ٱللَّٰهُ",
+                "أَسْتَغْفِرُ ٱللَّٰهَ",
+                "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِٱللَّٰهِ"
+            ];
+
+            const tasbihContainer = document.getElementById('tasbihContainer');
+            const counts = {};
+
+            tasbihPhrases.forEach(phrase => {
+                counts[phrase] = 0;
+            });
+
+            function renderTasbihCards() {
+                tasbihContainer.innerHTML = '';
+                tasbihPhrases.forEach(phrase => {
+                    const card = document.createElement('div');
+                    card.className = 'tasbih-card';
+                    card.setAttribute('role', 'button');
+                    card.setAttribute('aria-label', phrase);
+                    card.innerHTML = `
+                        <div class="tasbih-text">${phrase}</div>
+                        <div class="tasbih-count" id="count-${phrase}">٠</div>
+                    `;
+                    card.addEventListener('click', () => {
+                        counts[phrase]++;
+                        document.getElementById(`count-${phrase}`).textContent = counts[phrase];
+                        card.style.transform = 'scale(0.9)';
+                        card.style.background = '#2a3d1f';
+                        setTimeout(() => {
+                            card.style.transform = '';
+                            card.style.background = '';
+                        }, 150);
+                    });
+                    tasbihContainer.appendChild(card);
+                });
+            }
+            renderTasbihCards();
+
+            const shareText = "صَدَقَةٌ جَارِيَةٌ عَنْ رُوحِ ٱلْمَرْحُومِ جَمَال عَبَّاس. كُلُّ دُعَاءٍ أَوْ قِرَاءَةٍ أَوْ تَسْبِيحٍ مِنْ هَٰذِهِ ٱلصَّفْحَةِ هُوَ عَمَلٌ صَالِحٌ لَا يَنْقَطِعُ أَجْرُهُ بِإِذْنِ ٱللَّٰهِ. شَارِكْ لِيَنْتَفِعَ بِهَا ٱلْفَقِيدُ. رَحِمَهُ ٱللَّٰهُ وَغَفَرَ لَهُ.";
+            const shareTitle = "صَدَقَةٌ جَارِيَةٌ عَنْ رُوحِ جَمَال عَبَّاس";
+            const pageUrl = window.location.href;
+            const encodedUrl = encodeURIComponent(pageUrl);
+            const encodedText = encodeURIComponent(shareText);
+            const encodedTitle = encodeURIComponent(shareTitle);
+
+            document.getElementById('shareWhatsApp').addEventListener('click', () => {
+                window.open('https://wa.me/?text=' + encodedText + '%20' + encodedUrl, '_blank');
+            });
+
+            document.getElementById('shareFacebook').addEventListener('click', () => {
+                window.open('https://www.facebook.com/sharer/sharer.php?u=' + encodedUrl + '&quote=' + encodedText, '_blank');
+            });
+
+            document.getElementById('shareTwitter').addEventListener('click', () => {
+                window.open('https://twitter.com/intent/tweet?text=' + encodedText + '&url=' + encodedUrl, '_blank');
+            });
+
+            document.getElementById('shareTelegram').addEventListener('click', () => {
+                window.open('https://t.me/share/url?url=' + encodedUrl + '&text=' + encodedText, '_blank');
+            });
+
+            document.getElementById('shareMessenger').addEventListener('click', () => {
+                window.open('https://www.facebook.com/dialog/send?app_id=1813747452131452&link=' + encodedUrl + '&redirect_uri=' + encodedUrl, '_blank');
+            });
+
+            document.getElementById('shareEmail').addEventListener('click', () => {
+                window.location.href = 'mailto:?subject=' + encodedTitle + '&body=' + encodeURIComponent(shareText + '\n\n' + pageUrl);
+            });
+
+            document.getElementById('shareNative').addEventListener('click', async () => {
+                if (navigator.share) {
+                    try {
+                        await navigator.share({ title: shareTitle, text: shareText, url: pageUrl });
+                    } catch (err) { /* المستخدم ألغى */ }
+                } else {
+                    alert('ٱلْمُشَارَكَةُ ٱلْمُبَاشِرَةُ غَيْرُ مَدْعُومَةٍ. ٱسْتَخْدِمِ ٱلْأَزْرَارَ ٱلْأُخْرَىٰ أَوْ نَسْخَ ٱلرَّابِطِ.');
+                }
+            });
+
+            document.getElementById('copyLink').addEventListener('click', () => {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(pageUrl).then(() => {
+                        const btn = document.getElementById('copyLink');
+                        const orig = btn.innerHTML;
+                        btn.innerHTML = '<i class="fas fa-check"></i> تَمَّ';
+                        btn.style.background = '#2a5a2a';
+                        setTimeout(() => {
+                            btn.innerHTML = orig;
+                            btn.style.background = '';
+                        }, 1800);
+                    }).catch(() => {
+                        prompt('ٱنْسَخِ ٱلرَّابِطَ:', pageUrl);
+                    });
+                } else {
+                    prompt('ٱنْسَخِ ٱلرَّابِطَ:', pageUrl);
+                }
+            });
+
+            console.log('صَدَقَةٌ جَارِيَةٌ عَنْ رُوحِ جَمَال عَبَّاس');
+        })();
+    </script>
+</body>
+</html>
